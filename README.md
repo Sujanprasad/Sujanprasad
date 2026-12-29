@@ -14,7 +14,7 @@
 
 ## 🎯 About Me
 
-I'm a **3rd-year Computer Science student** at **SRKR Engineering College** passionate about building scalable web applications. I specialize in the **MERN Stack** and have hands-on experience with mo[...]
+I'm a **3rd-year Computer Science student** at **SRKR Engineering College** passionate about building scalable web applications. I specialize in the **MERN Stack** and have hands-on experience 
 
 - 🎓 **B.Tech in Computer Science & IT** (SRKR Engineering College)
 - 💼 Experienced in Full Stack Development with focus on performance & clean code
